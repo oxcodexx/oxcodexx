@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1200&pause=350&color=00B8C8&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=340&lines=%24+whoami;OmneX+-+Developer; ;%24+cat+about.txt;Name+++++++%3A+OmneX;Role+++++++%3A+Developer;Team+++++++%3A+CODEX+Team; ;%24+cat+interests.txt;Programming;Software+Development;Linux+%26+Termux;Building+Projects; ;%24+cat+currently.txt;Learning+new+things;Working+on+Python+projects;Improving+my+skills" alt="Animated Terminal About Me"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1000&pause=250&color=00B8C8&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=390&lines=%24+whoami;OmneX+-+Developer;%24+cat+about.txt;Name+++++++%3A+OmneX;Role+++++++%3A+Developer;Team+++++++%3A+CODEX+Team;%24+cat+interests.txt;Programming;Software+Development;Linux+%26+Termux;Building+Projects;%24+cat+currently.txt;Learning+new+things;Working+on+Python+projects;Improving+my+skills" alt="Animated Terminal About Me"/>
 
 <br>
 
@@ -128,7 +128,7 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00B8C8&center=true&vCenter=true&width=500&height=55&lines=Good+dev.+Good+coffee.;%3E+Coffee+%3D+Coding+fuel;Initializing+another+coding+session...&repeat=true" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00B8C8&center=true&vCenter=true&width=550&height=60&lines=Good+dev.+Good+coffee.;%3E+Coffee+%3D+Coding+fuel;Initializing+another+coding+session..." alt="Typing Animation"/>
 
 <br><br>
 
