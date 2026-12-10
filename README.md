@@ -19,17 +19,20 @@ Just a guy who loves coding, making things and learning how they work
 </div>
 
 
+
 ---
 
 <h2 align="center">👨‍💻 About Me</h2>
+
 ```diff
 + I'm OmneX
 + I enjoy writing code and building things
 + I like exploring how software works
 + I spend most of my free time coding
 + I'm part of the CODEX Team
----
+```
 
+---
 
 <h2 align="center"> ☕ Languages I Use</h2>
 
