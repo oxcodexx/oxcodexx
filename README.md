@@ -21,7 +21,7 @@ Just a guy who loves coding, making things and learning how they work
 ---
 
 <h2 align="center">👨‍💻 About Me</h2>
-```
+```diff
 - I'm **OmneX**
 - I enjoy writing code and building things
 - I like exploring how software works
