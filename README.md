@@ -30,7 +30,7 @@ Just a guy who loves coding, making things and learning how they work
 
 ---
 
-<h2 align="center">⚡ Languages I Use</h2>
+<h2 align="center"> Languages I Use</h2>
 
 <div align="center">
 
