@@ -110,33 +110,9 @@ Improving skills also
 
 </div>
 
----
 
-<h2 align="center">📊 Language Usage</h2>
 
-<div align="center">
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=donut-vertical&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58D5E8&text_color=FFFFFF&cache_seconds=86400"/>
-
-</div>
-
----
-
-<h2 align="center">🏆 GitHub Achievements</h2>
-
-<div align="center">
-
-<a href="https://github.com/oxcodexx">
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58D5E8&icon_color=9B7BFF&text_color=FFFFFF&rank_icon=github&cache_seconds=86400"/>
-</a>
-
-<br><br>
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=oxcodexx&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"/>
-
-</div>
-
----
 
 <h2 align="center">🌐 Find Me</h2>
 
