@@ -6,7 +6,7 @@
 
 # Hey, I'm OmneX
 
-**Just a guy who loves to code, explore, and understand how software works ☕**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1200&color=C7D2FE&center=true&vCenter=true&width=650&height=45&lines=Just+a+guy+who+loves+to+code+%E2%98%95;Explore%2C+learn%2C+and+understand+software." alt="About OmneX"/>
 
 <br>
 
@@ -29,31 +29,7 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td>
-
-```ini
-[ ABOUT ]
-Name       = OmneX
-Role       = Developer
-Team       = CODEX Team
-
-[ INTERESTS ]
-Programming
-Software Development
-Linux & Termux
-Building Projects
-
-[ CURRENTLY ]
-Learning new things
-Working on Python projects
-Improving skills also
-```
-
-</td>
-</tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1200&pause=350&color=00B8C8&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=340&lines=%24+whoami;OmneX+-+Developer; ;%24+cat+about.txt;Name+++++++%3A+OmneX;Role+++++++%3A+Developer;Team+++++++%3A+CODEX+Team; ;%24+cat+interests.txt;Programming;Software+Development;Linux+%26+Termux;Building+Projects; ;%24+cat+currently.txt;Learning+new+things;Working+on+Python+projects;Improving+my+skills" alt="Animated Terminal About Me"/>
 
 <br>
 
