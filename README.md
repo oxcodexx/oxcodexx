@@ -6,7 +6,7 @@
 
 # Hey, I'm OmneX
 
-**I enjoy coding, building projects and figuring out how things work.**
+**Just a guy who loves to code, explore, and understand how software works ☕**
 
 <br>
 
@@ -48,7 +48,7 @@ Building Projects
 [ CURRENTLY ]
 Learning new things
 Working on Python projects
-Improving my coding skills
+Improving skills also
 ```
 
 </td>
