@@ -110,9 +110,29 @@ Improving skills also
 
 </div>
 
+---
 
+<h2 align="center">🏆 GitHub Achievements</h2>
 
+<div align="center">
 
+<a href="https://github.com/oxcodexx">
+<img src="https://github-profile-trophy.vercel.app/?username=oxcodexx&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Trophies"/>
+</a>
+
+<br>
+
+<sub>More achievements will appear as I reach new milestones.</sub>
+
+<br><br>
+
+<a href="https://github.com/oxcodexx">
+<img src="https://img.shields.io/badge/VIEW-Official%20GitHub%20Profile-263C78?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
 
 <h2 align="center">🌐 Find Me</h2>
 
@@ -132,9 +152,7 @@ Improving skills also
 
 <br><br>
 
-<h3>☕ Give the developer a coffee.</h3>
-
-<sub>A good cup of coffee makes a good coding session.</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00B8C8&center=true&vCenter=true&width=500&height=55&lines=Good+dev.+Good+coffee.;%3E+Coffee+%3D+Coding+fuel;Initializing+another+coding+session...&repeat=true" alt="Typing Animation"/>
 
 <br><br>
 
