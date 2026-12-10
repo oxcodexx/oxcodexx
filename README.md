@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=1000&pause=450&color=00E5FF&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=410&lines=%E2%94%8C%E2%94%80%E2%94%80+%5B+OMNEX%40CODEX+%5D+%E2%94%80%E2%94%80%E2%94%90;%E2%94%82+%24+whoami;%E2%94%82+OmneX+-+Developer;%E2%94%82;%E2%94%82+%24+cat+about.txt;%E2%94%82+Name++++%3A+OmneX;%E2%94%82+Team++++%3A+CODEX+Team;%E2%94%82+Focus+++%3A+Software+Development;%E2%94%82;%E2%94%82+%24+ls+interests/;%E2%94%82+Programming/;%E2%94%82+Linux-Termux/;%E2%94%82+Building-Projects/;%E2%94%82;%E2%94%82+%24+cat+currently.txt;%E2%94%82+Learning+new+things...;%E2%94%82+Working+on+Python+projects...;%E2%94%82+Improving+my+skills...;%E2%94%94%E2%94%80%E2%94%80+%24+_%E2%94%80%E2%94%80%E2%94%98" alt="OmneX Terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1000&pause=250&color=00B8C8&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=390&lines=%24+whoami;OmneX+-+Developer;%24+cat+about.txt;Name+++++++%3A+OmneX;Role+++++++%3A+Developer;Team+++++++%3A+CODEX+Team;%24+cat+interests.txt;Programming;Software+Development;Linux+%26+Termux;Building+Projects;%24+cat+currently.txt;Learning+new+things;Working+on+Python+projects;Improving+my+skills" alt="Animated Terminal About Me"/>
 
 <br>
 
