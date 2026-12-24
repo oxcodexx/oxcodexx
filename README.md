@@ -265,7 +265,7 @@ See you in the next commit.
   alt="Animated gradient footer"
 />
 
-<sub>OMNEX / CODEX TEAM · BUILT WITH CURIOSITY</sub>
+
 
 </div>
 
