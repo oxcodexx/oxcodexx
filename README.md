@@ -1,29 +1,29 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:0a1628,100:0b1d33&text=OmneX&fontColor=00e5ff&fontSize=44&fontAlignY=50&section=header&animation=fadeIn" alt="OmneX" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:050b18,50:0a1d36,100:0b1f3a&text=OmneX&fontColor=00e5ff&fontSize=72&fontAlignY=45&desc=CODEX%20Team&descAlignY=68&descSize=18&descColor=7c4dff&animation=twinkling" alt="OmneX" width="100%"/>
 </p>
 
 <h1 align="center">Hey, I'm OmneX</h1>
 
 <p align="center">
-  I'm a developer from <b>CODEX Team</b>.<br/>
-  I enjoy programming, exploring software, and building projects.
+  I'm from <b>CODEX Team</b>.<br/>
+  I enjoy programming, exploring technology, and building things.
 </p>
 
 <p align="center">
-  <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/GitHub-oxcodexx-0b1d33?style=flat-square&logo=github&logoColor=00e5ff"/></a>
-  <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/Telegram-OmneX-0b1d33?style=flat-square&logo=telegram&logoColor=00e5ff"/></a>
-  <a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/Telegram-CODEX%20Team-0b1d33?style=flat-square&logo=telegram&logoColor=7c4dff"/></a>
+  <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/GitHub-oxcodexx-0b1f3a?style=flat-square&logo=github&logoColor=00e5ff"/></a>
+  <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/Telegram-OmneX-0b1f3a?style=flat-square&logo=telegram&logoColor=00e5ff"/></a>
+  <a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/Telegram-CODEX%20Team-0b1f3a?style=flat-square&logo=telegram&logoColor=7c4dff"/></a>
 </p>
 
 ---
 
 ## About
 
-Linux and Termux are where I spend most of my time. I write in Python, JavaScript, C and Bash, and I like building small projects that solve real problems. I'm part of CODEX Team, where we share ideas, code and late-night debugging.
+I spend most of my time in Linux and Termux, writing Python, C, JavaScript and Bash. I like learning how things work underneath, experimenting with ideas, and building projects that start as small curiosities. Being part of CODEX Team keeps that curiosity going.
 
 ---
 
-## Languages and Tools
+## Tools I Use
 
 <p align="center">
   <a href="https://www.python.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" alt="Python"/></a>&nbsp;&nbsp;
@@ -40,15 +40,11 @@ Linux and Termux are where I spend most of my time. I write in Python, JavaScrip
 
 ---
 
-## GitHub Activity
+## GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1d33&title_color=00e5ff&icon_color=7c4dff&text_color=c9d1d9" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1d33&title_color=00e5ff&text_color=c9d1d9" alt="Top languages" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oxcodexx&theme=tokyonight&hide_border=true&background=0b1d33&ring=00e5ff&fire=7c4dff&currStreakLabel=00e5ff" alt="GitHub streak" width="100%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1f3a&title_color=00e5ff&icon_color=7c4dff&text_color=c9d1d9" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1f3a&title_color=00e5ff&text_color=c9d1d9" alt="Top languages" height="170"/>
 </p>
 
 <p align="center">
@@ -57,24 +53,12 @@ Linux and Termux are where I spend most of my time. I write in Python, JavaScrip
 
 ---
 
-## Selected Projects
-
-- **SilentTunes** — a Telegram music bot built with Pyrogram and yt-dlp, with group moderation and games.
-
----
-
-## Find Me
-
 <p align="center">
-  <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/GitHub-oxcodexx-0b1d33?style=for-the-badge&logo=github&logoColor=00e5ff"/></a>
-  <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/Telegram-OmneX-0b1d33?style=for-the-badge&logo=telegram&logoColor=00e5ff"/></a>
-  <a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/CODEX%20Team-0b1d33?style=for-the-badge&logo=telegram&logoColor=7c4dff"/></a>
+  <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/GitHub-oxcodexx-0b1f3a?style=for-the-badge&logo=github&logoColor=00e5ff"/></a>
+  <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/Telegram-OmneX-0b1f3a?style=for-the-badge&logo=telegram&logoColor=00e5ff"/></a>
+  <a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/CODEX%20Team-0b1f3a?style=for-the-badge&logo=telegram&logoColor=7c4dff"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oxcodexx&style=flat-square&color=00e5ff&label=profile+views" alt="Profile views"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0a1628,100:0b1d33&section=footer&animation=twinkling" alt="footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:050b18,100:0b1f3a&section=footer&animation=twinkling" alt="footer" width="100%"/>
 </p>
