@@ -1,59 +1,65 @@
 
-<!-- ===================================================== -->
-<!--                    OMNEX README                       -->
-<!-- ===================================================== -->
+<!-- ========================================================= -->
+<!--                       OMNEX / README                      -->
+<!-- ========================================================= -->
 
-<!-- ISOMETRIC HEADER -->
 <div align="center">
-  <img
-    src="https://github.com/user-attachments/assets/8dacfd8d-0074-4229-bf8e-64bb61f50689"
-    width="100%"
-    alt="OmneX Isometric Developer Workspace"
-  />
+
+<!-- ISOMETRIC WORKSPACE -->
+<img
+  src="https://github.com/user-attachments/assets/8dacfd8d-0074-4229-bf8e-64bb61f50689"
+  width="100%"
+  alt="OmneX Isometric Workstation"
+/>
+
+<br/>
+
+<!-- ANIMATED IDENTITY -->
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2200&pause=1000&color=62E6FF&center=true&vCenter=true&repeat=true&width=700&height=55&lines=OmneX+%3E+initializing...;Exploring+the+digital+world.;Think.+Code.+Understand.;Welcome+to+my+workspace."
+  alt="Animated terminal introduction"
+/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/USER-OMNEX-071525?style=flat-square&labelColor=071525&color=62E6FF"/>
+<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX_MINDSET-071525?style=flat-square&labelColor=071525&color=9B8AFF"/>
+<img src="https://img.shields.io/badge/COMMUNITY-CODEX_TEAM-071525?style=flat-square&labelColor=071525&color=62E6FF"/>
+
+<br/><br/>
+
+</div>
+
+<!-- TERMINAL INTRO -->
+<div align="center">
+
+```bash
+┌──(omnex㉿workspace)-[~]
+└─$ whoami
+
+OmneX
+
+└─$ cat about.txt
+
+A developer exploring programming, systems and technology.
+Interested in understanding how things work beneath the surface.
+Part of CODEX Team.
+
+└─$ _
+```
+
 </div>
 
 <br/>
 
-<!-- INTRO ANIMATION -->
+<!-- NAVIGATION -->
 <div align="center">
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=62E6FF&center=true&vCenter=true&width=650&height=50&lines=HEY%2C+I'M+OMNEX.;CODE.+EXPLORE.+CREATE.;PART+OF+CODEX+TEAM."
-    alt="OmneX animated introduction"
-  />
-
-  <p>
-    <b>Programming · Technology · Exploration</b>
-  </p>
-
-  <p>
-    I'm from <b>CODEX Team</b>.<br/>
-    I enjoy programming, exploring technology,<br/>
-    and learning how things work.
-  </p>
-
-</div>
-
-<br/>
-
-<!-- MAIN NAVIGATION -->
-<div align="center">
-
-  <a href="#about">
-    <img src="https://img.shields.io/badge/ABOUT-071525?style=for-the-badge&logo=github&logoColor=62E6FF&labelColor=101C32" />
-  </a>
-  <a href="#languages">
-    <img src="https://img.shields.io/badge/LANGUAGES-071525?style=for-the-badge&logo=python&logoColor=62E6FF&labelColor=101C32" />
-  </a>
-  <a href="#environment">
-    <img src="https://img.shields.io/badge/ENVIRONMENT-071525?style=for-the-badge&logo=linux&logoColor=62E6FF&labelColor=101C32" />
-  </a>
-  <a href="#statistics">
-    <img src="https://img.shields.io/badge/STATISTICS-071525?style=for-the-badge&logo=github&logoColor=62E6FF&labelColor=101C32" />
-  </a>
-  <a href="#connect">
-    <img src="https://img.shields.io/badge/CONNECT-071525?style=for-the-badge&logo=telegram&logoColor=62E6FF&labelColor=101C32" />
-  </a>
+<a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-101C32?style=for-the-badge&logo=linux&logoColor=62E6FF"/></a>
+<a href="#languages"><img src="https://img.shields.io/badge/02_LANGUAGES-101C32?style=for-the-badge&logo=codeforces&logoColor=62E6FF"/></a>
+<a href="#environment"><img src="https://img.shields.io/badge/03_ENVIRONMENT-101C32?style=for-the-badge&logo=gnometerminal&logoColor=62E6FF"/></a>
+<a href="#activity"><img src="https://img.shields.io/badge/04_ACTIVITY-101C32?style=for-the-badge&logo=github&logoColor=62E6FF"/></a>
+<a href="#connect"><img src="https://img.shields.io/badge/05_CONNECT-101C32?style=for-the-badge&logo=telegram&logoColor=62E6FF"/></a>
 
 </div>
 
@@ -61,27 +67,30 @@
 
 ---
 
-<!-- ABOUT -->
 <a id="about"></a>
 
 <div align="center">
 
-## ◈ SYSTEM PROFILE
+## `01` / ABOUT
 
-<img src="https://img.shields.io/badge/IDENTITY-OMNEX-101C32?style=for-the-badge&labelColor=071525&color=101C32" />
-<img src="https://img.shields.io/badge/COMMUNITY-CODEX_TEAM-101C32?style=for-the-badge&labelColor=071525&color=101C32" />
-
-<br/><br/>
-
-**Hey, I'm OmneX.**
-
-I'm interested in programming, Linux, and exploring different areas of technology.
-
-I enjoy learning, experimenting, and understanding how things work behind the scenes.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071525,50:102B48,100:071525&height=2&section=header" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=9B8AFF&center=true&vCenter=true&width=500&height=30&lines=ALWAYS+LEARNING.;ALWAYS+EXPLORING.;ALWAYS+BUILDING." />
+### `Hello, World!`
+
+I'm **OmneX**, part of **CODEX Team**.
+
+I enjoy programming, exploring Linux and learning how technology works.
+
+My interests include software development, command-line environments and understanding systems from the inside out.
+
+<br/>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=9B8AFF&center=true&vCenter=true&width=500&height=35&lines=%24+learning+new+things...;%24+exploring+new+ideas...;%24+building+and+experimenting..."
+  alt="Terminal activity"
+/>
 
 </div>
 
@@ -89,42 +98,32 @@ I enjoy learning, experimenting, and understanding how things work behind the sc
 
 ---
 
-<!-- LANGUAGES -->
 <a id="languages"></a>
 
 <div align="center">
 
-## ◈ LANGUAGE MATRIX
+## `02` / LANGUAGE STACK
 
-<sub>LANGUAGES I USE AND EXPLORE</sub>
-
-<br/><br/>
-
-<a href="https://www.python.org/">
-  <img src="https://img.shields.io/badge/PYTHON-EXPLORE-071525?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=101C32"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-EXPLORE-071525?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=101C32"/>
-</a>
-<a href="https://en.cppreference.com/w/c">
-  <img src="https://img.shields.io/badge/C-LANGUAGE-071525?style=for-the-badge&logo=c&logoColor=62E6FF&labelColor=101C32"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071525,50:102B48,100:071525&height=2&section=header" width="100%"/>
 
 <br/>
 
-<a href="https://www.gnu.org/software/bash/">
-  <img src="https://img.shields.io/badge/BASH-SHELL-071525?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=101C32"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-  <img src="https://img.shields.io/badge/HTML5-WEB-071525?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=101C32"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-  <img src="https://img.shields.io/badge/CSS3-DESIGN-071525?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=101C32"/>
-</a>
+<sub>TOOLS OF EXPRESSION</sub>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,js,c,bash,html,css&theme=dark" alt="Programming language icons"/>
+<img src="https://skillicons.dev/icons?i=python,js,c,bash,html,css&theme=dark&perline=6" alt="Programming languages"/>
+
+<br/><br/>
+
+| LANGUAGE | AREA |
+|:---:|:---|
+| Python | General programming |
+| JavaScript | Web development |
+| C | Systems fundamentals |
+| Bash | Shell scripting |
+| HTML5 | Web structure |
+| CSS3 | Web styling |
 
 </div>
 
@@ -132,46 +131,35 @@ I enjoy learning, experimenting, and understanding how things work behind the sc
 
 ---
 
-<!-- ENVIRONMENT -->
 <a id="environment"></a>
 
 <div align="center">
 
-## ◈ DEVELOPMENT ENVIRONMENT
+## `03` / ENVIRONMENT
 
-<sub>TOOLS · EDITORS · OPERATING SYSTEMS</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071525,50:102B48,100:071525&height=2&section=header" width="100%"/>
 
-<br/><br/>
+<br/>
 
-### DEVELOPMENT TOOLS
-
-<a href="https://git-scm.com/">
-  <img src="https://img.shields.io/badge/GIT-VERSION_CONTROL-071525?style=for-the-badge&logo=git&logoColor=F05032&labelColor=101C32"/>
-</a>
-<a href="https://code.visualstudio.com/">
-  <img src="https://img.shields.io/badge/VS_CODE-EDITOR-071525?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=101C32"/>
-</a>
-<a href="https://neovim.io/">
-  <img src="https://img.shields.io/badge/NEOVIM-EDITOR-071525?style=for-the-badge&logo=neovim&logoColor=57A143&labelColor=101C32"/>
-</a>
+<sub>MY DIGITAL WORKSPACE</sub>
 
 <br/><br/>
 
-### SYSTEMS & ENVIRONMENTS
+### EDITORS & DEVELOPMENT
 
-<a href="https://www.linux.org/">
-  <img src="https://img.shields.io/badge/LINUX-ENVIRONMENT-071525?style=for-the-badge&logo=linux&logoColor=FCC624&labelColor=101C32"/>
-</a>
-<a href="https://termux.dev/">
-  <img src="https://img.shields.io/badge/TERMUX-TERMINAL-071525?style=for-the-badge&logo=android&logoColor=3DDC84&labelColor=101C32"/>
-</a>
-<a href="https://www.microsoft.com/windows/">
-  <img src="https://img.shields.io/badge/WINDOWS-OS-071525?style=for-the-badge&logo=windows&logoColor=00ADEF&labelColor=101C32"/>
-</a>
+<img src="https://skillicons.dev/icons?i=git,vscode,neovim&theme=dark" alt="Development tools"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,vscode,neovim,linux,windows&theme=dark" alt="Development tools and environments"/>
+### OPERATING SYSTEMS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=linux,windows,android&theme=dark" alt="Operating systems"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/TERMINAL-FIRST-071525?style=for-the-badge&logo=gnometerminal&logoColor=62E6FF"/>
+<img src="https://img.shields.io/badge/OPEN_SOURCE-071525?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/CODEX_TEAM-071525?style=for-the-badge&logo=telegram&logoColor=62E6FF"/>
 
 </div>
 
@@ -179,51 +167,46 @@ I enjoy learning, experimenting, and understanding how things work behind the sc
 
 ---
 
-<!-- GITHUB ANALYTICS -->
-<a id="statistics"></a>
+<a id="activity"></a>
 
 <div align="center">
 
-## ◈ GITHUB ANALYTICS
+## `04` / GITHUB ACTIVITY
 
-<sub>ACTIVITY · CONTRIBUTIONS · LANGUAGE STATISTICS</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071525,50:102B48,100:071525&height=2&section=header" width="100%"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/oxcodexx">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED&icon_color=9B8AFF&ring_color=62E6FF&include_all_commits=true"
-    width="49%"
-    alt="GitHub statistics"
-  />
-</a>
-<a href="https://github.com/oxcodexx?tab=repositories">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED"
-    width="41%"
-    alt="Most used programming languages"
-  />
-</a>
+<sub>LIVE PROFILE DATA · CONTRIBUTIONS · REPOSITORIES</sub>
 
 <br/><br/>
 
-<a href="https://github.com/oxcodexx">
-  <img
-    src="https://streak-stats.demolab.com?user=oxcodexx&hide_border=true&background=071525&ring=62E6FF&fire=9B8AFF&currStreakLabel=62E6FF&sideLabels=C8D9ED&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8196B0"
-    width="75%"
-    alt="GitHub contribution streak"
-  />
-</a>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED&icon_color=9B8AFF&include_all_commits=true"
+  width="48%"
+  alt="GitHub statistics"
+/>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED"
+  width="40%"
+  alt="Top languages"
+/>
 
 <br/><br/>
 
-<a href="https://github.com/oxcodexx">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx&bg_color=071525&color=C8D9ED&line=42D9F5&point=9B8AFF&area=true&area_color=123C59&hide_border=true"
-    width="100%"
-    alt="GitHub contribution activity graph"
-  />
-</a>
+<img
+  src="https://streak-stats.demolab.com?user=oxcodexx&hide_border=true&background=071525&ring=62E6FF&fire=9B8AFF&currStreakLabel=62E6FF&sideLabels=C8D9ED&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8196B0"
+  width="75%"
+  alt="GitHub contribution streak"
+/>
+
+<br/><br/>
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx&bg_color=071525&color=C8D9ED&line=62E6FF&point=9B8AFF&area=true&area_color=102B48&hide_border=true"
+  width="100%"
+  alt="Contribution activity graph"
+/>
 
 </div>
 
@@ -231,42 +214,43 @@ I enjoy learning, experimenting, and understanding how things work behind the sc
 
 ---
 
-<!-- CONNECT -->
 <a id="connect"></a>
 
 <div align="center">
 
-## ◈ ESTABLISH CONNECTION
+## `05` / ESTABLISH CONNECTION
 
-<sub>FIND ME ACROSS THE INTERNET</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071525,50:102B48,100:071525&height=2&section=header" width="100%"/>
+
+<br/>
+
+<sub>OPEN A CONNECTION</sub>
 
 <br/><br/>
 
 <a href="https://github.com/oxcodexx">
-  <img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-62E6FF?style=for-the-badge&logo=github&logoColor=071525&labelColor=101C32"/>
+  <img src="https://img.shields.io/badge/GITHUB-071525?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=071525"/>
 </a>
-
-<br/>
 
 <a href="https://t.me/OmneXpy">
-  <img src="https://img.shields.io/badge/TELEGRAM-PERSONAL-229ED9?style=for-the-badge&logo=telegram&logoColor=FFFFFF&labelColor=101C32"/>
+  <img src="https://img.shields.io/badge/TELEGRAM-071525?style=for-the-badge&logo=telegram&logoColor=62E6FF&labelColor=071525"/>
 </a>
-
-<br/>
 
 <a href="https://t.me/termuxcodex">
-  <img src="https://img.shields.io/badge/CODEX_TEAM-EXPLORE-9B8AFF?style=for-the-badge&logo=telegram&logoColor=FFFFFF&labelColor=101C32"/>
+  <img src="https://img.shields.io/badge/CODEX_TEAM-071525?style=for-the-badge&logo=telegram&logoColor=9B8AFF&labelColor=071525"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/oxcodexx">
-  <img src="https://img.shields.io/badge/EXPLORE-MY_REPOSITORIES-071525?style=for-the-badge&logo=github&logoColor=62E6FF&labelColor=101C32"/>
-</a>
+```bash
+┌──(omnex㉿workspace)-[~]
+└─$ echo "Thanks for visiting."
 
-<br/><br/>
+Thanks for visiting.
+See you in the next commit.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1200&color=62E6FF&center=true&vCenter=true&width=500&height=30&lines=THANKS+FOR+VISITING.;SEE+YOU+IN+THE+NEXT+COMMIT." />
+└─$ exit
+```
 
 </div>
 
@@ -275,12 +259,16 @@ I enjoy learning, experimenting, and understanding how things work behind the sc
 <!-- FOOTER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00D9FF,50:536DFF,100:9B8AFF&section=footer" width="100%"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:071525,35:123C59,70:536DFF,100:9B8AFF&height=130&section=footer"
+  width="100%"
+  alt="Animated gradient footer"
+/>
 
-<sub>OMNEX · CODEX TEAM</sub>
+<sub>OMNEX / CODEX TEAM · BUILT WITH CURIOSITY</sub>
 
 </div>
 
-<!-- END -->
-
-
+<!-- ========================================================= -->
+<!--                         END                               -->
+<!-- ========================================================= -->
