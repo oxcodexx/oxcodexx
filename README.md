@@ -156,122 +156,176 @@
   <text x="925" y="445" text-anchor="end" font-family="monospace" font-size="10" letter-spacing="2" fill="#83a6c2">CODEX TEAM</text>
 </svg>
 
-<!-- INTRO -->
-<h1 align="center">Hey, I'm OmneX</h1>
+&#x20;\<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=55DDF5&center=true&vCenter=true&width=520&lines=Part+of+CODEX+Team;Programming+%2F+Linux+%2F+Termux;Always+curious+about+how+things+work." alt="Introduction animation"/>
-</p>
+\<a href="[https://github.com/oxcodexx](https://github.com/oxcodexx)">
+&#x20; \<img src="[https://img.shields.io/badge/OPEN_PROFILE-oxcodexx-071525?style=for-the-badge&logo=github&logoColor=62E6FF&labelColor=101C32](https://img.shields.io/badge/OPEN_PROFILE-oxcodexx-071525?style=for-the-badge\&logo=github\&logoColor=62E6FF\&labelColor=101C32)"/>
+\</a>
+\<a href="[https://t.me/OmneXpy](https://t.me/OmneXpy)">
+&#x20; \<img src="[https://img.shields.io/badge/TELEGRAM-CONNECT-071525?style=for-the-badge&logo=telegram&logoColor=62E6FF&labelColor=101C32](https://img.shields.io/badge/TELEGRAM-CONNECT-071525?style=for-the-badge\&logo=telegram\&logoColor=62E6FF\&labelColor=101C32)"/>
+\</a>
+\<a href="[https://t.me/termuxcodex](https://t.me/termuxcodex)">
+&#x20; \<img src="[https://img.shields.io/badge/CODEX_TEAM-EXPLORE-071525?style=for-the-badge&logo=telegram&logoColor=9B8AFF&labelColor=101C32](https://img.shields.io/badge/CODEX_TEAM-EXPLORE-071525?style=for-the-badge\&logo=telegram\&logoColor=9B8AFF\&labelColor=101C32)"/>
+\</a>
 
-<p align="center">
-  I'm from <b>CODEX Team</b>.<br/>
-  I enjoy programming, exploring technology, and building things.<br/>
-  Most of my time goes into Python, Linux, experimenting and learning something new.
-</p>
+\</div>
 
-<p align="center">
-  <a href="https://github.com/oxcodexx">
-    <img src="https://img.shields.io/badge/GitHub-oxcodexx-101c32?style=flat&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://t.me/OmneXpy">
-    <img src="https://img.shields.io/badge/Telegram-Personal-101c32?style=flat&logo=telegram&logoColor=26A5E4"/>
-  </a>
-  <a href="https://t.me/termuxcodex">
-    <img src="https://img.shields.io/badge/CODEX-Team-101c32?style=flat&logo=telegram&logoColor=9B8AFF"/>
-  </a>
-</p>
+\<div align="center">
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=62E6FF&center=true&vCenter=true&width=650&height=45&lines=HEY%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=2500\&pause=900\&color=62E6FF\&center=true\&vCenter=true\&width=650\&height=45\&lines=HEY%2C+I)'M+OMNEX.;CODE.+EXPLORE.+CREATE.;PART+OF+CODEX+TEAM." />
 
-<!-- LANGUAGES -->
-<h2 align="center">⌁ Languages I Use</h2>
+\</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,c,bash,html,css&theme=dark" alt="Python JavaScript C Bash HTML CSS"/>
-</p>
+---
 
-<p align="center">
-  <sub>
-    Python &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; C
-    &nbsp;·&nbsp; Bash &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3
-  </sub>
-</p>
+\<div align="center">
 
-<br/>
+### ◈ SYSTEM PROFILE
 
-<!-- TOOLS -->
-<h2 align="center">⌁ Tools & Environments</h2>
+**OmneX** · CODEX Team
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,vscode,neovim,linux&theme=dark" alt="Git VS Code Neovim Linux"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="Android / Termux"/>
-</p>
+Programming, exploring technology, and learning how things work.
 
-<p align="center">
-  <sub>
-    Git &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Neovim
-    &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Termux
-  </sub>
-</p>
+`PYTHON`　`LINUX`　`OPEN SOURCE`　`EXPERIMENTATION`
 
-<br/>
+\</div>
 
-<!-- GITHUB ACTIVITY -->
-<h2 align="center">⌁ GitHub Activity</h2>
+\<br/>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&hide_border=true&bg_color=0B1D36&title_color=62E6FF&text_color=C8D9ED&icon_color=9B8AFF&ring_color=62E6FF"
-    height="175"
-    alt="GitHub statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&hide_border=true&bg_color=0B1D36&title_color=62E6FF&text_color=C8D9ED"
-    height="175"
-    alt="Most used languages"
-  />
-</p>
+\<div align="center">
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=oxcodexx&hide_border=true&background=0B1D36&ring=62E6FF&fire=9B8AFF&currStreakLabel=62E6FF&sideLabels=C8D9ED&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8196B0"
-    width="75%"
-    alt="GitHub contribution streak"
-  />
-</p>
+### ◈ QUICK NAVIGATION
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx&bg_color=071525&color=C8D9ED&line=42D9F5&point=9B8AFF&area=true&area_color=123C59&hide_border=true"
-    width="100%"
-    alt="GitHub contribution activity graph"
-  />
-</p>
+\<a href="#languages">
+&#x20; \<img src="[https://img.shields.io/badge/01-LANGUAGES-101C32?style=for-the-badge&labelColor=071525&color=101C32](https://img.shields.io/badge/01-LANGUAGES-101C32?style=for-the-badge\&labelColor=071525\&color=101C32)"/>
+\</a>
+\<a href="#environment">
+&#x20; \<img src="[https://img.shields.io/badge/02-ENVIRONMENT-101C32?style=for-the-badge&labelColor=071525&color=101C32](https://img.shields.io/badge/02-ENVIRONMENT-101C32?style=for-the-badge\&labelColor=071525\&color=101C32)"/>
+\</a>
+\<a href="#statistics">
+&#x20; \<img src="[https://img.shields.io/badge/03-STATISTICS-101C32?style=for-the-badge&labelColor=071525&color=101C32](https://img.shields.io/badge/03-STATISTICS-101C32?style=for-the-badge\&labelColor=071525\&color=101C32)"/>
+\</a>
+\<a href="#connect">
+&#x20; \<img src="[https://img.shields.io/badge/04-CONNECT-101C32?style=for-the-badge&labelColor=071525&color=101C32](https://img.shields.io/badge/04-CONNECT-101C32?style=for-the-badge\&labelColor=071525\&color=101C32)"/>
+\</a>
 
-<br/>
+\</div>
 
-<!-- CONNECT -->
-<h2 align="center">⌁ Find Me Around</h2>
+\<br/>
 
-<p align="center">
-  <a href="https://github.com/oxcodexx">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="30" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://t.me/OmneXpy">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="30" alt="Telegram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://t.me/termuxcodex">
-    <img src="https://cdn.simpleicons.org/telegram/9B8AFF" width="30" alt="CODEX Team"/>
-  </a>
-</p>
+\<a id="languages">\</a>
 
-<p align="center">
-  <sub>Thanks for stopping by.</sub>
-</p>
+\<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:536DFF,100:9B8AFF&section=footer" width="100%" alt="Footer separator"/>
-</p>
+## ◈ LANGUAGE MATRIX
+
+\<a href="[https://www.python.org/](https://www.python.org/)">
+&#x20; \<img src="[https://img.shields.io/badge/PYTHON-LEARNING-0B1D36?style=for-the-badge&logo=python&logoColor=FFD43B](https://img.shields.io/badge/PYTHON-LEARNING-0B1D36?style=for-the-badge\&logo=python\&logoColor=FFD43B)"/>
+\</a>
+\<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)">
+&#x20; \<img src="[https://img.shields.io/badge/JAVASCRIPT-EXPLORE-0B1D36?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JAVASCRIPT-EXPLORE-0B1D36?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)"/>
+\</a>
+\<a href="[https://en.cppreference.com/w/c](https://en.cppreference.com/w/c)">
+&#x20; \<img src="[https://img.shields.io/badge/C-LANGUAGE-0B1D36?style=for-the-badge&logo=c&logoColor=62E6FF](https://img.shields.io/badge/C-LANGUAGE-0B1D36?style=for-the-badge\&logo=c\&logoColor=62E6FF)"/>
+\</a>
+
+\<a href="[https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)">
+&#x20; \<img src="[https://img.shields.io/badge/BASH-SHELL-0B1D36?style=for-the-badge&logo=gnubash&logoColor=FFFFFF](https://img.shields.io/badge/BASH-SHELL-0B1D36?style=for-the-badge\&logo=gnubash\&logoColor=FFFFFF)"/>
+\</a>
+\<a href="[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-WEB-0B1D36?style=for-the-badge&logo=html5&logoColor=E34F26](https://img.shields.io/badge/HTML5-WEB-0B1D36?style=for-the-badge\&logo=html5\&logoColor=E34F26)"/>
+\</a>
+\<a href="[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)">
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-DESIGN-0B1D36?style=for-the-badge&logo=css3&logoColor=1572B6](https://img.shields.io/badge/CSS3-DESIGN-0B1D36?style=for-the-badge\&logo=css3\&logoColor=1572B6)"/>
+\</a>
+
+\</div>
+
+\<br/>
+
+\<a id="environment">\</a>
+
+\<div align="center">
+
+## ◈ DEVELOPMENT ENVIRONMENT
+
+**TOOLS**
+
+\<a href="[https://git-scm.com/](https://git-scm.com/)">
+&#x20; \<img src="[https://img.shields.io/badge/GIT-101C32?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/GIT-101C32?style=for-the-badge\&logo=git\&logoColor=F05032)"/>
+\</a>
+\<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">
+&#x20; \<img src="[https://img.shields.io/badge/VS_CODE-101C32?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC](https://img.shields.io/badge/VS_CODE-101C32?style=for-the-badge\&logo=visualstudiocode\&logoColor=007ACC)"/>
+\</a>
+\<a href="[https://neovim.io/](https://neovim.io/)">
+&#x20; \<img src="[https://img.shields.io/badge/NEOVIM-101C32?style=for-the-badge&logo=neovim&logoColor=57A143](https://img.shields.io/badge/NEOVIM-101C32?style=for-the-badge\&logo=neovim\&logoColor=57A143)"/>
+\</a>
+
+**SYSTEMS & ENVIRONMENTS**
+
+\<a href="[https://www.linux.org/](https://www.linux.org/)">
+&#x20; \<img src="[https://img.shields.io/badge/LINUX-101C32?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/LINUX-101C32?style=for-the-badge\&logo=linux\&logoColor=FCC624)"/>
+\</a>
+\<a href="[https://termux.dev/](https://termux.dev/)">
+&#x20; \<img src="[https://img.shields.io/badge/TERMUX-101C32?style=for-the-badge&logo=android&logoColor=3DDC84](https://img.shields.io/badge/TERMUX-101C32?style=for-the-badge\&logo=android\&logoColor=3DDC84)"/>
+\</a>
+\<a href="[https://www.microsoft.com/windows/](https://www.microsoft.com/windows/)">
+&#x20; \<img src="[https://img.shields.io/badge/WINDOWS-101C32?style=for-the-badge&logo=windows&logoColor=00ADEF](https://img.shields.io/badge/WINDOWS-101C32?style=for-the-badge\&logo=windows\&logoColor=00ADEF)"/>
+\</a>
+
+\</div>
+
+\<br/>
+
+\<a id="statistics">\</a>
+
+\<div align="center">
+
+## ◈ GITHUB ANALYTICS
+
+\<a href="[https://github.com/oxcodexx](https://github.com/oxcodexx)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED&icon_color=9B8AFF&ring_color=62E6FF&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=oxcodexx\&show_icons=true\&hide_border=true\&bg_color=071525\&title_color=62E6FF\&text_color=C8D9ED\&icon_color=9B8AFF\&ring_color=62E6FF\&include_all_commits=true)"/>
+\</a>
+
+\<a href="[https://github.com/oxcodexx?tab=repositories](https://github.com/oxcodexx?tab=repositories)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED](https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx\&layout=compact\&hide_border=true\&bg_color=071525\&title_color=62E6FF\&text_color=C8D9ED)"/>
+\</a>
+
+\<br/>
+
+\<a href="[https://github.com/oxcodexx](https://github.com/oxcodexx)">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=oxcodexx&hide_border=true&background=071525&ring=62E6FF&fire=9B8AFF&currStreakLabel=62E6FF&sideLabels=C8D9ED&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8196B0](https://streak-stats.demolab.com?user=oxcodexx\&hide_border=true\&background=071525\&ring=62E6FF\&fire=9B8AFF\&currStreakLabel=62E6FF\&sideLabels=C8D9ED\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=8196B0)"/>
+\</a>
+
+\<br/>
+
+\<a href="[https://github.com/oxcodexx](https://github.com/oxcodexx)">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx&bg_color=071525&color=C8D9ED&line=42D9F5&point=9B8AFF&area=true&area_color=123C59&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx\&bg_color=071525\&color=C8D9ED\&line=42D9F5\&point=9B8AFF\&area=true\&area_color=123C59\&hide_border=true)" width="100%"/>
+\</a>
+
+\</div>
+
+\<br/>
+
+\<a id="connect">\</a>
+
+\<div align="center">
+
+## ◈ ESTABLISH CONNECTION
+
+\<a href="[https://github.com/oxcodexx](https://github.com/oxcodexx)">   \<img src="[https://img.shields.io/badge/GITHUB-VISIT_PROFILE-62E6FF?style=for-the-badge&logo=github&logoColor=071525&labelColor=62E6FF](https://img.shields.io/badge/GITHUB-VISIT_PROFILE-62E6FF?style=for-the-badge\&logo=github\&logoColor=071525\&labelColor=62E6FF)"/> \</a>
+
+\<a href="[https://t.me/OmneXpy](https://t.me/OmneXpy)">   \<img src="[https://img.shields.io/badge/TELEGRAM-PERSONAL-229ED9?style=for-the-badge&logo=telegram&logoColor=FFFFFF&labelColor=071525](https://img.shields.io/badge/TELEGRAM-PERSONAL-229ED9?style=for-the-badge\&logo=telegram\&logoColor=FFFFFF\&labelColor=071525)"/> \</a>
+
+\<a href="[https://t.me/termuxcodex](https://t.me/termuxcodex)">   \<img src="[https://img.shields.io/badge/CODEX_TEAM-JOIN-9B8AFF?style=for-the-badge&logo=telegram&logoColor=FFFFFF&labelColor=071525](https://img.shields.io/badge/CODEX_TEAM-JOIN-9B8AFF?style=for-the-badge\&logo=telegram\&logoColor=FFFFFF\&labelColor=071525)"/> \</a>
+
+\<br/>\<br/>
+
+\<sub>Thanks for exploring my corner of GitHub.\</sub>
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:536DFF,100:9B8AFF&section=footer](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:00D9FF,50:536DFF,100:9B8AFF\&section=footer)" width="100%"/>
+
+\</div>
+
