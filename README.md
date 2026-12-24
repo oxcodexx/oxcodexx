@@ -1,141 +1,80 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:0a1628,100:0b1d33&text=OmneX&fontColor=00e5ff&fontSize=44&fontAlignY=50&section=header&animation=fadeIn" alt="OmneX" width="100%"/>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17102D,30:263C78,65:3455A4,100:00B8C8&height=220&section=header&text=OmneX&fontSize=90&fontColor=FFFFFF&fontAlignY=45&desc=PROGRAMMER%20%7C%20DEVELOPER&descSize=15&descColor=C7D2FE&descAlignY=72&animation=fadeIn"/>
+<h1 align="center">Hey, I'm OmneX</h1>
 
-<br>
+<p align="center">
+  I'm a developer from <b>CODEX Team</b>.<br/>
+  I enjoy programming, exploring software, and building projects.
+</p>
 
-# Hey, I'm OmneX
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1200&color=C7D2FE&center=true&vCenter=true&width=650&height=45&lines=Just+a+guy+who+loves+to+code+%E2%98%95;Explore%2C+learn%2C+and+understand+software." alt="About OmneX"/>
-
-<br>
-
-<a href="https://t.me/OmneXpy">
-<img src="https://img.shields.io/badge/Telegram-OmneXpy-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-<a href="https://t.me/termuxcodex">
-<img src="https://img.shields.io/badge/CODEX_TEAM-TermuxCodex-7952B3?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=oxcodexx&label=PROFILE%20VIEWS&color=263C78&style=for-the-badge"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/GitHub-oxcodexx-0b1d33?style=flat-square&logo=github&logoColor=00e5ff"/></a>
+  <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/Telegram-OmneX-0b1d33?style=flat-square&logo=telegram&logoColor=00e5ff"/></a>
+  <a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/Telegram-CODEX%20Team-0b1d33?style=flat-square&logo=telegram&logoColor=7c4dff"/></a>
+</p>
 
 ---
 
-<h2 align="center">👨‍💻 About Me</h2>
+## About
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1000&pause=250&color=00B8C8&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=390&lines=%24+whoami;OmneX+-+Developer;%24+cat+about.txt;Name+++++++%3A+OmneX;Role+++++++%3A+Developer;Team+++++++%3A+CODEX+Team;%24+cat+interests.txt;Programming;Software+Development;Linux+%26+Termux;Building+Projects;%24+cat+currently.txt;Learning+new+things;Working+on+Python+projects;Improving+my+skills" alt="Animated Terminal About Me"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/FOCUS-Programming-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/INTEREST-Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/TEAM-CODEX-7952B3?style=flat-square"/>
-
-</div>
+Linux and Termux are where I spend most of my time. I write in Python, JavaScript, C and Bash, and I like building small projects that solve real problems. I'm part of CODEX Team, where we share ideas, code and late-night debugging.
 
 ---
 
-<h2 align="center">⚙️ Languages & Technologies</h2>
+## Languages and Tools
 
-<div align="center">
-
-### Programming Languages
-
-<a href="https://www.python.org/">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</a>
-<a href="https://www.gnu.org/software/bash/">
-<img src="https://img.shields.io/badge/Bash-293137?style=for-the-badge&logo=gnubash&logoColor=white"/>
-</a>
-<a href="https://en.cppreference.com/w/c">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-</a>
-
-### Web Technologies
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</a>
-
-### Tools & Environment
-
-<a href="https://code.visualstudio.com/">
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</a>
-<a href="https://git-scm.com/">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</a>
-<a href="https://www.linux.org/">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</a>
-<a href="https://termux.dev/">
-<img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=android&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="https://www.python.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" alt="Python"/></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript"/></a>&nbsp;&nbsp;
+  <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" alt="C"/></a>&nbsp;&nbsp;
+  <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="48" alt="Bash"/></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" alt="HTML5"/></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" alt="CSS3"/></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git"/></a>&nbsp;&nbsp;
+  <a href="https://code.visualstudio.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" alt="VS Code"/></a>&nbsp;&nbsp;
+  <a href="https://www.kernel.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" alt="Linux"/></a>&nbsp;&nbsp;
+  <a href="https://termux.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" alt="Termux"/></a>
+</p>
 
 ---
 
-<h2 align="center">🏆 GitHub Achievements</h2>
+## GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1d33&title_color=00e5ff&icon_color=7c4dff&text_color=c9d1d9" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1d33&title_color=00e5ff&text_color=c9d1d9" alt="Top languages" height="170"/>
+</p>
 
-<a href="https://github.com/oxcodexx">
-<img src="https://github-profile-trophy.vercel.app/?username=oxcodexx&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Trophies"/>
-</a>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oxcodexx&theme=tokyonight&hide_border=true&background=0b1d33&ring=00e5ff&fire=7c4dff&currStreakLabel=00e5ff" alt="GitHub streak" width="100%"/>
+</p>
 
-<br>
-
-<sub>More achievements will appear as I reach new milestones.</sub>
-
-<br><br>
-
-<a href="https://github.com/oxcodexx">
-<img src="https://img.shields.io/badge/VIEW-Official%20GitHub%20Profile-263C78?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=oxcodexx&theme=onedark&no-frame=true&margin-w=8&column=7" alt="Trophies" width="100%"/>
+</p>
 
 ---
 
-<h2 align="center">🌐 Find Me</h2>
+## Selected Projects
 
-<div align="center">
+- **SilentTunes** — a Telegram music bot built with Pyrogram and yt-dlp, with group moderation and games.
 
-<a href="https://github.com/oxcodexx">
-<img src="https://img.shields.io/badge/GitHub-oxcodexx-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+---
 
-<a href="https://t.me/OmneXpy">
-<img src="https://img.shields.io/badge/Telegram-Personal-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
+## Find Me
 
-<a href="https://t.me/termuxcodex">
-<img src="https://img.shields.io/badge/CODEX_Team-TermuxCodex-7952B3?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/GitHub-oxcodexx-0b1d33?style=for-the-badge&logo=github&logoColor=00e5ff"/></a>
+  <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/Telegram-OmneX-0b1d33?style=for-the-badge&logo=telegram&logoColor=00e5ff"/></a>
+  <a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/CODEX%20Team-0b1d33?style=for-the-badge&logo=telegram&logoColor=7c4dff"/></a>
+</p>
 
-<br><br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=oxcodexx&style=flat-square&color=00e5ff&label=profile+views" alt="Profile views"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00B8C8&center=true&vCenter=true&width=550&height=60&lines=Good+dev.+Good+coffee.;%3E+Coffee+%3D+Coding+fuel;Initializing+another+coding+session..." alt="Typing Animation"/>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8C8,35:3455A4,70:263C78,100:17102D&height=140&section=footer"/>
-
-**Thanks for visiting!**
-
-<sub>OmneX · OX-CODEX</sub>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0a1628,100:0b1d33&section=footer&animation=twinkling" alt="footer" width="100%"/>
+</p>
