@@ -168,3 +168,4 @@
   <text x="78" y="445" font-family="monospace" font-size="10" fill="#6e91ad" letter-spacing="2">OMNEX / PERSONAL SPACE</text>
   <text x="922" y="445" text-anchor="end" font-family="monospace" font-size="10" fill="#6e91ad" letter-spacing="2">CODEX TEAM</text>
 </svg>
+
