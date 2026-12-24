@@ -155,3 +155,123 @@
   <text x="75" y="445" font-family="monospace" font-size="10" letter-spacing="2" fill="#83a6c2">OMNEX / PERSONAL SPACE</text>
   <text x="925" y="445" text-anchor="end" font-family="monospace" font-size="10" letter-spacing="2" fill="#83a6c2">CODEX TEAM</text>
 </svg>
+
+<!-- INTRO -->
+<h1 align="center">Hey, I'm OmneX</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=55DDF5&center=true&vCenter=true&width=520&lines=Part+of+CODEX+Team;Programming+%2F+Linux+%2F+Termux;Always+curious+about+how+things+work." alt="Introduction animation"/>
+</p>
+
+<p align="center">
+  I'm from <b>CODEX Team</b>.<br/>
+  I enjoy programming, exploring technology, and building things.<br/>
+  Most of my time goes into Python, Linux, experimenting and learning something new.
+</p>
+
+<p align="center">
+  <a href="https://github.com/oxcodexx">
+    <img src="https://img.shields.io/badge/GitHub-oxcodexx-101c32?style=flat&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://t.me/OmneXpy">
+    <img src="https://img.shields.io/badge/Telegram-Personal-101c32?style=flat&logo=telegram&logoColor=26A5E4"/>
+  </a>
+  <a href="https://t.me/termuxcodex">
+    <img src="https://img.shields.io/badge/CODEX-Team-101c32?style=flat&logo=telegram&logoColor=9B8AFF"/>
+  </a>
+</p>
+
+<br/>
+
+<!-- LANGUAGES -->
+<h2 align="center">⌁ Languages I Use</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,c,bash,html,css&theme=dark" alt="Python JavaScript C Bash HTML CSS"/>
+</p>
+
+<p align="center">
+  <sub>
+    Python &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; C
+    &nbsp;·&nbsp; Bash &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3
+  </sub>
+</p>
+
+<br/>
+
+<!-- TOOLS -->
+<h2 align="center">⌁ Tools & Environments</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,vscode,neovim,linux&theme=dark" alt="Git VS Code Neovim Linux"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="Android / Termux"/>
+</p>
+
+<p align="center">
+  <sub>
+    Git &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Neovim
+    &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Termux
+  </sub>
+</p>
+
+<br/>
+
+<!-- GITHUB ACTIVITY -->
+<h2 align="center">⌁ GitHub Activity</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&hide_border=true&bg_color=0B1D36&title_color=62E6FF&text_color=C8D9ED&icon_color=9B8AFF&ring_color=62E6FF"
+    height="175"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&hide_border=true&bg_color=0B1D36&title_color=62E6FF&text_color=C8D9ED"
+    height="175"
+    alt="Most used languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=oxcodexx&hide_border=true&background=0B1D36&ring=62E6FF&fire=9B8AFF&currStreakLabel=62E6FF&sideLabels=C8D9ED&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8196B0"
+    width="75%"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx&bg_color=071525&color=C8D9ED&line=42D9F5&point=9B8AFF&area=true&area_color=123C59&hide_border=true"
+    width="100%"
+    alt="GitHub contribution activity graph"
+  />
+</p>
+
+<br/>
+
+<!-- CONNECT -->
+<h2 align="center">⌁ Find Me Around</h2>
+
+<p align="center">
+  <a href="https://github.com/oxcodexx">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="30" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/OmneXpy">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="30" alt="Telegram"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/termuxcodex">
+    <img src="https://cdn.simpleicons.org/telegram/9B8AFF" width="30" alt="CODEX Team"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>Thanks for stopping by.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:536DFF,100:9B8AFF&section=footer" width="100%" alt="Footer separator"/>
+</p>
