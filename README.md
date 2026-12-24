@@ -23,7 +23,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/USER-OMNEX-071525?style=flat-square&labelColor=071525&color=62E6FF"/>
-<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX_MINDSET-071525?style=flat-square&labelColor=071525&color=9B8AFF"/>
+<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX-071525?style=flat-square&labelColor=071525&color=9B8AFF"/>
 <img src="https://img.shields.io/badge/COMMUNITY-CODEX_TEAM-071525?style=flat-square&labelColor=071525&color=62E6FF"/>
 
 <br/><br/>
