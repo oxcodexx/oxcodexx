@@ -59,7 +59,7 @@ I'm also part of **CODEX Team**. It's a nice place to share ideas and talk about
 
 </div>
 
-VS Code is my usual editor. I use Neovim too, mostly because working in the terminal is fun.
+VS Code is my usual editor. I use Neovim too, mostly because working in the terminal! And honestly Neovim is my first love hehe!
 
 <a id="setup"></a>
 
@@ -86,9 +86,6 @@ I watch anime when I get some free time. These are my favorites:
 
 </div>
 
-Naruto, One Punch Man and Dragon Ball Super.
-
-Good fights, great characters, and somehow another episode turns into five.
 
 <a id="activity"></a>
 
@@ -122,7 +119,7 @@ Good fights, great characters, and somehow another episode turns into five.
 
 <br/><br/>
 
-<sub>Thanks for visiting my corner of GitHub.</sub>
+<sub>Thanks for visiting!, Have a nice day <3 </sub>
 
 </div>
 
