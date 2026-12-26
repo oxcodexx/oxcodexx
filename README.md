@@ -5,7 +5,7 @@
 
 <br/>
 
-# OmneX
+
 
 `Programming | Linux | Terminal | Anime`
 
