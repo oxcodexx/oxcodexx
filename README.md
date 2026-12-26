@@ -40,26 +40,17 @@
 
 ### OmneX
 
-*Programmer · Linux enthusiast · Tool builder*
+*Programmer | Linux enthusiast | Tool builder*
 
 </div>
 
-I'm OmneX, a developer interested in programming, Linux environments, and understanding how software works internally.
+Hey, I'm OmneX.
 
-Most of my time goes into Python. I enjoy building command-line utilities, experimenting with automation, exploring how programs execute, and turning small ideas into working projects.
+I spend most of my time learning Python and working on small projects. I usually end up exploring something new while building  sometimes it's how a Python feature works, sometimes it's a command-line tool, or just an idea I want to try out.
 
-I didn't want to learn programming just to write code that runs. I want to understand the logic behind it — how things are structured, how they communicate, and what happens when something goes wrong.
+I'm also interested in Linux, automation and how things work behind the scenes. I prefer figuring things out myself, experimenting with code and learning from the mistakes along the way.
 
-A few things I spend time on:
-
-- **Python:** problem solving, scripting, project development and standard-library tools.
-- **CLI development:** building terminal-based utilities with practical use cases.
-- **Linux & Termux:** working with command-line environments and exploring the system.
-- **Automation:** writing scripts to handle repetitive tasks.
-- **Systems:** learning how software behaves internally and exploring lower-level concepts.
-- **Open source:** building projects, improving documentation and sharing work on GitHub.
-
-I'm also part of **CODEX Team**, where I share an interest in development and technology.
+Outside of coding, I'm part of CODEX Team and enjoy being around people who are into technology and development.
 
 ---
 
