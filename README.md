@@ -44,7 +44,7 @@ I like writing code, working in the terminal, and figuring out why something isn
 
 Sometimes a script gives me an error, and somehow that becomes my whole evening.
 
-I'm also part of **CODEX Team**. It's a nice place to share ideas and talk about tech.
+I'm also part of *CODEX Team*. It's a nice place to share ideas and talk about tech.
 
 <a id="tools"></a>
 
@@ -89,7 +89,7 @@ I watch anime when I get some free time. These are my favorites:
 
 </div>
 
-<sub>Thanks for visiting!, Have a nice day <3 </sub>
+<sub>Thanks for visiting! Have a nice day <3 </sub>
 
 </div>
 
