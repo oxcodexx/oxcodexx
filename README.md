@@ -5,7 +5,7 @@
 <br/>
 
 # OmneX
-`coding · breaking things · fixing them · linux`
+`coding | breaking things | fixing them | linux`
 
 <br/>
 
@@ -31,11 +31,11 @@
 
 ## What I actually like
 
-Mujhe coding karna pasand hai — khaaskar jab koi script raat ke 2 baje ajeeb sa error de aur reason samajh aaye.
+I enjoy coding, especially those late-night moments when a script throws a strange error and I can't rest until I figure out what's causing it.
 
-- **Things I enjoy:** terminal workflows, custom prompts, small scripts, weird bugs, clean diffs.
-- **Things I skip:** over-engineered boilerplate, fake hype, copy-paste tutorials.
-- **People:** CODEX Team — good folks, late-night experiments.
+- **What I enjoy:** Working in the terminal, custom prompts, writing small scripts, debugging weird issues, and keeping code clean.
+- **What I'm not into:** Unnecessary complexity, bloated boilerplate, fake hype, or blindly copying tutorials.
+- **Community:** I'm part of **CODEX Team**, where I get to share ideas and experiment with other tech enthusiasts
 
 ---
 
@@ -84,7 +84,7 @@ Mujhe coding karna pasand hai — khaaskar jab koi script raat ke 2 baje ajeeb s
 
 <a href="https://github.com/oxcodexx"><img src="https://img.shields.io/badge/PROFILE-OXCODEXX-071525?style=for-the-badge&logo=github&logoColor=62E6FF&labelColor=101C32" alt="Profile"/></a>
 <a href="https://t.me/OmneXpy"><img src="https://img.shields.io/badge/DM-TELEGRAM-071525?style=for-the-badge&logo=telegram&logoColor=9B8AFF&labelColor=101C32" alt="DM"/></a>
-<a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/CHAT-CODEX-071525?style=for-the-badge&logo=telegram&logoColor=62E6FF&labelColor=101C32" alt="Chat"/></a>
+<a href="https://t.me/termuxcodex"><img src="https://img.shields.io/badge/CHANNEL-071525?style=for-the-badge&logo=telegram&logoColor=62E6FF&labelColor=101C32" alt="Chat"/></a>
 
 </div>
 
