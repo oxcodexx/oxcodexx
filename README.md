@@ -23,15 +23,18 @@
 
 <br/><br/>
 
+<img src="https://img.shields.io/github/stars/oxcodexx?style=for-the-badge&logo=github&logoColor=62E6FF&label=TOTAL%20STARS&color=071525" alt="Total Stars"/>
+<img src="https://img.shields.io/github/followers/oxcodexx?style=for-the-badge&logo=github&logoColor=9B8AFF&label=FOLLOWERS&color=071525" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Foxcodexx&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&logo=github&logoColor=62E6FF&color=071525" alt="Public Repositories"/>
+
+<br/><br/>
+
 <a href="#about"><img src="https://img.shields.io/badge/About-101C32?style=flat-square&logo=github&logoColor=62E6FF"/></a>
 <a href="#tools"><img src="https://img.shields.io/badge/Tools-101C32?style=flat-square&logo=visualstudiocode&logoColor=9B8AFF"/></a>
 <a href="#setup"><img src="https://img.shields.io/badge/Setup-101C32?style=flat-square&logo=linux&logoColor=62E6FF"/></a>
 <a href="#anime"><img src="https://img.shields.io/badge/Anime-101C32?style=flat-square&logo=crunchyroll&logoColor=9B8AFF"/></a>
-<a href="#activity"><img src="https://img.shields.io/badge/Activity-101C32?style=flat-square&logo=github&logoColor=62E6FF"/></a>
 
 </div>
-
----
 
 <a id="about"></a>
 
@@ -86,42 +89,10 @@ I watch anime when I get some free time. These are my favorites:
 
 </div>
 
-
-<a id="activity"></a>
-
-## GitHub activity
-
-<div align="center">
-
-<a href="https://github.com/oxcodexx">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=oxcodexx&show_icons=true&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED&icon_color=9B8AFF&include_all_commits=true" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/oxcodexx">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxcodexx&layout=compact&hide_border=true&bg_color=071525&title_color=62E6FF&text_color=C8D9ED" alt="Top languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=oxcodexx&hide_border=true&background=071525&ring=62E6FF&fire=9B8AFF&currStreakLabel=62E6FF&sideLabels=C8D9ED&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8196B0" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=oxcodexx&bg_color=071525&color=C8D9ED&line=62E6FF&point=9B8AFF&area=true&area_color=102B48&hide_border=true" alt="Activity graph"/>
-
-<br/><br/>
-
-<a href="https://github.com/oxcodexx">
-  <img src="https://img.shields.io/badge/Visit_my_GitHub-071525?style=for-the-badge&logo=github&logoColor=62E6FF"/>
-</a>
-<a href="https://t.me/OmneXpy">
-  <img src="https://img.shields.io/badge/Message_me-071525?style=for-the-badge&logo=telegram&logoColor=9B8AFF"/>
-</a>
-
-<br/><br/>
-
 <sub>Thanks for visiting!, Have a nice day <3 </sub>
 
 </div>
+
 
 
 
