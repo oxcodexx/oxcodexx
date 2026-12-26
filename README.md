@@ -7,7 +7,7 @@
 
 # OmneX
 
-`python | linux | terminal | anime`
+`Programming | Linux | Terminal | Anime`
 
 <br/>
 
