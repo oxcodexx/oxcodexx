@@ -42,7 +42,7 @@
 
 I like writing code, working in the terminal, and figuring out why something isn't working.
 
-Sometimes a small Python script gives me an error, and somehow that becomes my whole evening.
+Sometimes a script gives me an error, and somehow that becomes my whole evening.
 
 I'm also part of **CODEX Team**. It's a nice place to share ideas and talk about tech.
 
