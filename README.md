@@ -49,7 +49,7 @@ I enjoy coding, especially those late-night moments when a script throws a stran
 
 </div>
 
-`python` · `bash` · `javascript` · `c` · `git` · `html/css`
+
 
 ---
 
